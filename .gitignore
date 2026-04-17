@@ -1,0 +1,25 @@
+# Virtual Environment
+researchenv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# Uploaded / generated files
+uploads/
+*.pdf
+*.json
+
+# Vector DB / FAISS files
+research_paper_vector_db/
+
+# VS Code settings (optional)
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
